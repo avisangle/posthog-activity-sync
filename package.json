@@ -1,6 +1,6 @@
 {
   "name": "posthog-activity-sync",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "license": "MIT",
   "description": "PostHog product activity for Twenty CRM: shows each person's recent events and sessions from PostHog on their People record.",
   "author": "Avinash Sangle (https://github.com/avisangle)",
