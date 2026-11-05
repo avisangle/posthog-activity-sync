@@ -19,9 +19,20 @@
   "keywords": [
     "twenty-app",
     "twenty",
+    "twenty-crm",
+    "twenty-crm-app",
     "crm",
+    "open-source-crm",
     "posthog",
-    "analytics"
+    "posthog-integration",
+    "product-analytics",
+    "hogql",
+    "product-led-growth",
+    "plg",
+    "sales",
+    "customer-success",
+    "web-analytics",
+    "crm-integration"
   ],
   "packageManager": "yarn@4.13.0",
   "scripts": {
