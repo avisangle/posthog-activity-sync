@@ -1,7 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
-  <rect width="80" height="80" rx="16" fill="#141414"/>
-  <rect x="20" y="20" width="16" height="16" rx="4" fill="#FAFAFA"/>
-  <rect x="44" y="20" width="16" height="16" rx="4" fill="#FAFAFA" opacity="0.6"/>
-  <rect x="20" y="44" width="16" height="16" rx="4" fill="#FAFAFA" opacity="0.6"/>
-  <rect x="44" y="44" width="16" height="16" rx="4" fill="#FAFAFA" opacity="0.3"/>
+  <style>
+    .pulse { animation: trace 4s ease-in-out infinite; }
+    @keyframes trace {
+      0% { stroke-dashoffset: 96; }
+      45%, 75% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -96; }
+    }
+    .dot { animation: blink 4s ease-in-out infinite; }
+    @keyframes blink {
+      0%, 35%, 100% { fill-opacity: 0.35; }
+      50%, 70% { fill-opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse { animation: none; stroke-dashoffset: 0; }
+      .dot { animation: none; fill-opacity: 1; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1D1B3A"/>
+      <stop offset="1" stop-color="#3B2A6B"/>
+    </linearGradient>
+    <linearGradient id="line" x1="14" y1="40" x2="66" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDBA74"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+  </defs>
+  <rect width="80" height="80" rx="18" fill="url(#bg)"/>
+  <rect x="14" y="54" width="52" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.14"/>
+  <path class="pulse" d="M14 44 H26 L32 28 L40 50 L47 34 L52 44 H66"
+    stroke="url(#line)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"
+    stroke-dasharray="96" stroke-dashoffset="0"/>
+  <circle class="dot" cx="61" cy="24" r="5" fill="#FFFFFF"/>
 </svg>
